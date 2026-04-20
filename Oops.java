@@ -17,7 +17,7 @@ class Car extends Engine implements Vehicle {
         System.out.println("Car starts with speed: " + getSpeed());
     }
 }
-public class Main {
+public class Oops {
     public static void main(String[] args) {
 
         Car c = new Car();
